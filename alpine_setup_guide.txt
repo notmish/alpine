@@ -112,13 +112,8 @@ Disk: 256G + 256G
 		$ doas apk add gpu-screen-recorder@testing <screen record, uses the @testing repo from step 9. if it fails take help from ai>
 
 12. Build dwm and slstatus:
-		$ mkdir -p ~/.local/src && cd ~/.local/src
-		$ git clone https://git.suckless.org/dwm
-		$ git clone https://git.suckless.org/slstatus
-	now make your own dwm and slstatus config.h, put them in each folder, then:
-		$ cd ~/.local/src/dwm && doas make clean install
-		$ cd ~/.local/src/slstatus && doas make clean install
-
+		This repo has suckless folder where the dwm and slstatus is. its inside .config and do edits to your need. these are the default no patch variant. add patches like fibonacci layout, systray, etc.
+		
 13. Now these are inside ~/.xinitrc :
 
 #!/bin/sh
@@ -138,11 +133,7 @@ slstatus &
 dunst &
 exec dwm
 
-	to start X automatically after login on tty1, add to ~/.profile :
-		if [ -z "$DISPLAY" ] && [ "$(tty)" = /dev/tty1 ]; then startx; fi
-	(or just type startx)
-
-Also add this to delete orphan .serveraut files after poweroff and reboot on ~/.profile:
+Also add this to ~/.profile to delete orphan .serverauth files after poweroff/reboot and also do startx automatically :
 if [ -z "$DISPLAY" ] && [ "$(tty)" = /dev/tty1 ]; then
 	rm -f "$HOME"/.serverauth.*
 	startx
