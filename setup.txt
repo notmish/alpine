@@ -69,7 +69,7 @@ Disk: 256G + 256G
 		$ mkdir -p ~/Pictures/screenshots && scrot ~/Pictures/screenshots/%Y-%m-%d_%H-%M-%S.png <fullscreen>
 		$ mkdir -p ~/Pictures/screenshots && scrot -s -f ~/Pictures/screenshots/%Y-%m-%d_%H-%M-%S.png <selection>
 	wallpaper:
-		$ feh --bg-fill ~/Pictures/Wallpaper/angel.jpg <example. it creates ~/.fehbg, which .xinitrc runs>
+		$ feh --bg-fill ~/Pictures/Wallpaper/natureoffear.png <example. it creates ~/.fehbg, which .xinitrc runs>
 	notification: make sure volume and brightness shortcuts notify what and how much changed.
 	example lines for dwm config.h (the \" is only for C strings):
 		brightnessctl set +10% && notify-send 'Brightness' \"$(brightnessctl get)\"
