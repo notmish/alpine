@@ -40,7 +40,6 @@ Disk: 256G + 256G
 
 5. Sound and DBus:
 		$ doas apk add dbus dbus-x11 pipewire wireplumber pipewire-pulse pipewire-alsa alsa-utils
-		$ doas apk add pipewire-openrc wireplumber-openrc <optional, only for openrc user services. NOT needed when started from .xinitrc, never use both>
 		$ doas rc-update add dbus default && doas rc-service dbus start
 	customize your alsa audio and mic by lowering the boost and capture levels
 		$ alsamixer <F3 for speaker (playback), F4 for mic (capture), F6 to select soundcard. on default soundcard lower all mic levels to 22, do the same for the normal one too>
