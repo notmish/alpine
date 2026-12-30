@@ -111,7 +111,7 @@ Disk: 256G + 256G
 		$ doas apk add gpu-screen-recorder@testing <screen record, uses the @testing repo from step 9. if it fails take help from ai>
 
 12. Build dwm and slstatus:
-		This repo has suckless folder where the dwm and slstatus is. its inside .config and do edits to your need. these are the default no patch variant. add patches like fibonacci layout, systray, etc.
+		This repo has suckless folder where the dwm and slstatus version and there configs are. clone their original repo and do edits to your need and copy these 2 configs to their folders and rename them to config.h then build them. these are the default no patch variant. add patches like fibonacci layout, systray, etc.
 		
 13. Now these are inside ~/.xinitrc :
 
